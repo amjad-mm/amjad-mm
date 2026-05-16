@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi there 👋 I'm Amjad
 
-<!--
-**amjad-mm/amjad-mm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* 🌱 I’m currently learning JavaScript and Web Development
+* 💻 I’m interested in building real-world projects
+* 🚀 Goal: Become a Full Stack Developer
+* 📚 Currently improving my problem-solving skills
+* 🤝 I’m looking to collaborate on beginner-friendly projects
+* ⚡ I believe consistency is the key to growth
 
-Here are some ideas to get you started:
+### Connect with me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* GitHub: https://github.com/amjad-mm
+* LinkedIn: https://linkedin.com/in/amjad-mm
